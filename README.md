@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm Mohamed Said
+💻 Full Stack Software Engineer
+I specialize in designing secure and scalable applications with strong expertise in backend development, system architecture, and modern frontend technologies.
 
-<!--
-**moha-12/moha-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Languages & Technologies
+💻 Backend Development
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+PHP – Advanced level (Laravel ecosystem)
+Java – Enterprise backend development (Spring Boot)
+🎨 Frontend Development
+
+
+Vue.js – SPA development with Inertia
+React / React Native – Cross-platform mobile apps
+JavaScript / TypeScript – Modern frontend architecture
+Tailwind CSS – Clean and responsive UI design
+🗄️ Database & DevOps
+
+
+MySQL / PostgreSQL
+Docker
+Nginx
+Linux Server Administration
+Git & Version Control
+🧠 Core Strengths
+Secure Authentication Systems
+API Design & RESTful Architecture
+Role-Based Access Control
+Scalable Backend Systems
+Clean & Maintainable Code Practices
